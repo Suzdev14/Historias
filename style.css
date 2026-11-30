@@ -45,25 +45,35 @@ body::before {
   left: 0;
   width: 300%;
   height: 300%;
-  background: 
-    radial-gradient(white 1px, transparent 1px),
-    radial-gradient(white 1px, transparent 1px);
+  background:
+    radial-gradient(#50C878 1px, transparent 1px),
+    radial-gradient(#50C878 1px, transparent 1px);
   background-size: 100px 100px;
   background-position: 0 0, 50px 50px;
   z-index: -1;
   animation: moverEstrellas 60s linear infinite, parpadeoEstrellas 2s ease-in-out infinite alternate;
-  opacity: 0.15;
+  opacity: 0.65;
   pointer-events: none;
 }
 
 @keyframes moverEstrellas {
-  0% { transform: translate(0, 0); }
-  100% { transform: translate(-100px, -100px); }
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(-100px, -100px);
+  }
 }
 
 @keyframes parpadeoEstrellas {
-  0% { opacity: 0.1; }
-  100% { opacity: 0.3; }
+  0% {
+    opacity: 0.1;
+  }
+
+  100% {
+    opacity: 0.3;
+  }
 }
 
 /* ===================== */
@@ -94,8 +104,13 @@ h2 {
 }
 
 @keyframes brillarTexto {
-  from { text-shadow: 0 0 5px #00ffd5; }
-  to   { text-shadow: 0 0 20px #00ffd5, 0 0 40px #0ff; }
+  from {
+    text-shadow: 0 0 5px #00ffd5;
+  }
+
+  to {
+    text-shadow: 0 0 20px #00ffd5, 0 0 40px #0ff;
+  }
 }
 
 h3 {
@@ -133,7 +148,8 @@ table {
   border: 1px solid #00ffc3;
 }
 
-th, td {
+th,
+td {
   padding: 20px;
   border: 1px solid #00ffc3;
   text-align: left;
@@ -182,8 +198,15 @@ img:hover {
 }
 
 @keyframes aparecer-img {
-  from { opacity: 0; transform: scale(0.8); }
-  to   { opacity: 1; transform: scale(1); }
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 /* ===================== */
@@ -224,8 +247,15 @@ img:hover {
 }
 
 @keyframes parpadeo {
-  0%, 100% { opacity: 1; }
-  50%      { opacity: 0; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
 }
 
 /* ===================== */
@@ -372,7 +402,9 @@ a:visited {
     padding: 10px 20px;
   }
 
-  table, th, td {
+  table,
+  th,
+  td {
     font-size: 14px;
   }
 
